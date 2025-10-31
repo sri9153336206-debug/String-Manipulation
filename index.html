@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>    
+
+        let sentence = prompt("Enter a sentence:")
+        
+        let count = sentence.trim().split(" ").length
+        
+        let word = prompt("Enter the word you want to replace:")
+        let newWord = prompt("Enter the new word:")
+        let newSentence = sentence.replaceAll(word, newWord)
+        
+        let substring = prompt("Enter a word to check:")
+        let ispresent = sentence.includes(substring)
+        
+        console.log(`Original Sentence: ${sentence}`)
+        console.log(`Total Word: ${count}`)
+        console.log(`Replaced Sentence: ${newSentence}`)
+        console.log(`Is ${substring} Present? ${ispresent ? "Yes" : "No"}`)
+
+    </script>
+
+</body>
+</html>
